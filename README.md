@@ -1,6 +1,6 @@
 # Personal Job Radar
 
-Every morning at 06:30 IST, a GitHub Action checks the careers pages of my ~100 target companies
+Every morning at 06:30 IST, a GitHub Action checks the careers pages of my ~250 target companies
 (from `Job_Switch_Top100_Companies.xlsx`), keeps the openings that fit my profile, scores them
 (rules + a free Groq LLM review), and shows them on a private dashboard. Everything runs on free tiers.
 

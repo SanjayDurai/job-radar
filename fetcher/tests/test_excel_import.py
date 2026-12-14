@@ -7,7 +7,7 @@ import pytest
 from conftest import make_workbook, row
 from sqlalchemy import select
 
-from radar.companies_config import merge_sheet_into_yaml
+from radar.companies_config import load_companies_yaml, merge_sheet_into_yaml
 from radar.excel_import import (
     SheetError,
     normalize_region,
@@ -53,11 +53,17 @@ def test_slugify():
 
 def test_real_workbook_parses():
     rows = read_companies(DEFAULT_XLSX)
-    assert len(rows) == 100
-    assert len({r.slug for r in rows}) == 100
+    assert len(rows) >= 100
+    assert len({r.slug for r in rows}) == len(rows)
     regions = Counter(r.region for r in rows)
-    assert regions == {"abroad": 38, "india_other": 37, "chennai": 20, "remote_global": 4, "india_remote": 1}
+    assert set(regions) <= {"abroad", "india_other", "chennai", "remote_global", "india_remote"}
     assert all(r.careers_url.startswith("https://") for r in rows)
+
+
+def test_every_company_in_the_sheet_has_a_fetch_method():
+    entries = load_companies_yaml()
+    unknown = [r.name for r in read_companies(DEFAULT_XLSX) if entries.get(r.slug, {}).get("source_type", "unknown") == "unknown"]
+    assert unknown == []  # each one is either fetched or explicitly "manual"
 
 
 def test_sheet_errors_are_collected(tmp_path):

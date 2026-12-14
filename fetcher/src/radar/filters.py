@@ -31,6 +31,8 @@ TOO_SENIOR_LEVEL = re.compile(
     r"|\b(engineer|scientist|developer|analyst)\s+v\b",  # "Engineer V" = senior level at Google & others
     re.I,
 )
+# "Customer Support Agent" is a person, not an AI agent: ignored when looking for AI words in the title
+HUMAN_AGENT = re.compile(r"\b(support|service|care|complaints?|claims|booking|reservations?|call cent(er|re))\s+agents?\b", re.I)
 ALLOWED_PHRASES = re.compile(
     r"member of (the )?technical staff"  # contains "staff" but is an entry level at many firms
     r"|\((senior|sr\.?)\)",  # "(Senior) Engineer" = junior or senior, common in German job ads
@@ -61,7 +63,7 @@ def check_title(title: str) -> TitleVerdict:
     m = TOO_SENIOR_LEVEL.search(t)
     if m:
         return TitleVerdict(False, f"too-senior level '{m.group(0)}' in title")
-    if AI_TITLE.search(title):
+    if AI_TITLE.search(HUMAN_AGENT.sub(" ", title)):
         return TitleVerdict(True, "AI/ML title", ai_title=True)
     if GENERIC_SWE_TITLE.search(title):
         return TitleVerdict(True, "software engineering title", ai_title=False)
@@ -117,7 +119,9 @@ def mentions_country(text: str, key: str) -> bool:
 
 OTHER_PLACES = re.compile(
     r"\b(united states|usa|u\.s\.|china|taiwan|korea|hong kong|israel|poland|spain|france|italy|portugal|mexico|brazil|"
-    r"argentina|egypt|pakistan|turkey|vietnam|philippines|malaysia|indonesia|san francisco|new york|seattle|austin|"
+    r"argentina|serbia|romania|czechia|czech republic|hungary|bulgaria|ukraine|sweden|denmark|norway|finland|austria|"
+    r"switzerland|belgium|greece|costa rica|colombia|chile|south africa|saudi arabia|new zealand|sri lanka|egypt|pakistan|turkey|"
+    r"vietnam|philippines|malaysia|indonesia|san francisco|new york|seattle|austin|"
     r"san diego|boston|chicago|los angeles|wilton|phoenix|toronto)\b",
     re.I,
 )

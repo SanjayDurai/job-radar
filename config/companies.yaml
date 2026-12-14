@@ -889,3 +889,1263 @@ elastic:
     board: elastic
   notes: auto-detected (name-guess); 385 open jobs at detection
   in_sheet: true
+uniphore:
+  name: Uniphore
+  careers_url: https://www.uniphore.com/careers/
+  source_type: workday
+  source_config:
+    host: uniphore.wd503.myworkdayjobs.com
+    tenant: uniphore
+    site: Uniphore
+  notes: added Dec 2026; 25 open jobs when checked
+  in_sheet: true
+astrazeneca:
+  name: AstraZeneca
+  careers_url: https://careers.astrazeneca.com/
+  source_type: eightfold
+  source_config:
+    host: astrazeneca.eightfold.ai
+    domain: astrazeneca.com
+    location: India
+  notes: added Dec 2026; 11 open jobs when checked
+  in_sheet: true
+contentstack:
+  name: Contentstack
+  careers_url: https://job-boards.greenhouse.io/contentstack
+  source_type: greenhouse
+  source_config:
+    board: contentstack
+  notes: added Dec 2026; 13 open jobs when checked
+  in_sheet: true
+fractal:
+  name: Fractal
+  careers_url: https://fractal.ai/careers/
+  source_type: workday
+  source_config:
+    host: fractal.wd1.myworkdayjobs.com
+    tenant: fractal
+    site: Careers
+  notes: added Dec 2026; 82 open jobs when checked
+  in_sheet: true
+trimble:
+  name: Trimble
+  careers_url: https://www.trimble.com/en/careers
+  source_type: workday
+  source_config:
+    host: trimble.wd1.myworkdayjobs.com
+    tenant: trimble
+    site: TrimbleCareers
+    applied_facets:
+      locationCountry:
+      - c4f78be1a8f14da0ab49ce1162348a5e
+  notes: added Dec 2026; 7 open jobs when checked
+  in_sheet: true
+barclays:
+  name: Barclays
+  careers_url: https://search.jobs.barclays/
+  source_type: workday
+  source_config:
+    host: barclays.wd3.myworkdayjobs.com
+    tenant: barclays
+    site: External_Career_Site_Barclays
+  notes: added Dec 2026; 160 open jobs when checked
+  in_sheet: true
+bny:
+  name: BNY
+  careers_url: https://www.bny.com/corporate/global/en/careers.html
+  source_type: oracle_hcm
+  source_config:
+    host: eofe.fa.us2.oraclecloud.com
+    site: BNY-Careers
+  notes: added Dec 2026; 451 open jobs when checked
+  in_sheet: true
+caterpillar:
+  name: Caterpillar
+  careers_url: https://careers.caterpillar.com/
+  source_type: sitemap
+  source_config:
+    url: https://careers.caterpillar.com/sitemap.xml
+    link_regex: /en/jobs/([^/]+)/[^/]+
+  notes: added Dec 2026; 794 open jobs when checked
+  in_sheet: true
+citi:
+  name: Citi
+  careers_url: https://jobs.citi.com/
+  source_type: eightfold
+  source_config:
+    host: citi.eightfold.ai
+    domain: citi.com
+    location: India
+  notes: added Dec 2026; 251 open jobs when checked
+  in_sheet: true
+ups-technology:
+  name: UPS Technology
+  careers_url: https://www.jobs-ups.com/
+  source_type: sitemap
+  source_config:
+    url: https://www.jobs-ups.com/sitemap.xml
+    link_regex: /global/en/job/([^/]+)/
+  notes: added Dec 2026; 2564 open jobs when checked
+  in_sheet: true
+airbnb:
+  name: Airbnb
+  careers_url: https://job-boards.greenhouse.io/airbnb
+  source_type: greenhouse
+  source_config:
+    board: airbnb
+  notes: added Dec 2026; 178 open jobs when checked
+  in_sheet: true
+amd:
+  name: AMD
+  careers_url: https://careers.amd.com/
+  source_type: jibe
+  source_config:
+    base: https://careers.amd.com
+    path: careers-home
+  notes: added Dec 2026; 1214 open jobs when checked
+  in_sheet: true
+cloudflare:
+  name: Cloudflare
+  careers_url: https://job-boards.greenhouse.io/cloudflare
+  source_type: greenhouse
+  source_config:
+    board: cloudflare
+  notes: added Dec 2026; 553 open jobs when checked
+  in_sheet: true
+composio:
+  name: Composio
+  careers_url: https://jobs.ashbyhq.com/composio
+  source_type: ashby
+  source_config:
+    board: composio
+  notes: added Dec 2026; 33 open jobs when checked
+  in_sheet: true
+cresta:
+  name: Cresta
+  careers_url: https://job-boards.greenhouse.io/cresta
+  source_type: greenhouse
+  source_config:
+    board: cresta
+  notes: added Dec 2026; 63 open jobs when checked
+  in_sheet: true
+ema:
+  name: Ema
+  careers_url: https://jobs.ashbyhq.com/ema
+  source_type: ashby
+  source_config:
+    board: ema
+  notes: added Dec 2026; 42 open jobs when checked
+  in_sheet: true
+glean:
+  name: Glean
+  careers_url: https://job-boards.greenhouse.io/gleanwork
+  source_type: greenhouse
+  source_config:
+    board: gleanwork
+  notes: added Dec 2026; 108 open jobs when checked
+  in_sheet: true
+harvey:
+  name: Harvey
+  careers_url: https://jobs.ashbyhq.com/harvey
+  source_type: ashby
+  source_config:
+    board: harvey
+  notes: added Dec 2026; 334 open jobs when checked
+  in_sheet: true
+notion:
+  name: Notion
+  careers_url: https://jobs.ashbyhq.com/notion
+  source_type: ashby
+  source_config:
+    board: notion
+  notes: added Dec 2026; 171 open jobs when checked
+  in_sheet: true
+sarvam-ai:
+  name: Sarvam AI
+  careers_url: https://jobs.ashbyhq.com/sarvam
+  source_type: ashby
+  source_config:
+    board: sarvam
+  notes: added Dec 2026; 48 open jobs when checked
+  in_sheet: true
+together-ai:
+  name: Together AI
+  careers_url: https://job-boards.greenhouse.io/togetherai
+  source_type: greenhouse
+  source_config:
+    board: togetherai
+  notes: added Dec 2026; 83 open jobs when checked
+  in_sheet: true
+addepar:
+  name: Addepar
+  careers_url: https://job-boards.greenhouse.io/addepar1
+  source_type: greenhouse
+  source_config:
+    board: addepar1
+  notes: added Dec 2026; 110 open jobs when checked
+  in_sheet: true
+atlan:
+  name: Atlan
+  careers_url: https://jobs.ashbyhq.com/atlan
+  source_type: ashby
+  source_config:
+    board: atlan
+  notes: added Dec 2026; 9 open jobs when checked
+  in_sheet: true
+blackrock:
+  name: BlackRock
+  careers_url: https://careers.blackrock.com/
+  source_type: sitemap
+  source_config:
+    url: https://careers.blackrock.com/sitemap.xml
+    link_regex: /job/[^/]+/[^/]+/\d+/(\d+)
+    location_segment: 1
+  notes: added Dec 2026; 262 open jobs when checked
+  in_sheet: true
+browserstack:
+  name: BrowserStack
+  careers_url: https://www.browserstack.com/careers
+  source_type: workday
+  source_config:
+    host: browserstack.wd3.myworkdayjobs.com
+    tenant: browserstack
+    site: External
+  notes: added Dec 2026; 18 open jobs when checked
+  in_sheet: true
+coinbase:
+  name: Coinbase
+  careers_url: https://job-boards.greenhouse.io/coinbase
+  source_type: greenhouse
+  source_config:
+    board: coinbase
+  notes: added Dec 2026; 245 open jobs when checked
+  in_sheet: true
+datadog:
+  name: Datadog
+  careers_url: https://job-boards.greenhouse.io/datadog
+  source_type: greenhouse
+  source_config:
+    board: datadog
+  notes: added Dec 2026; 405 open jobs when checked
+  in_sheet: true
+eightfold-ai:
+  name: Eightfold AI
+  careers_url: https://eightfold.ai/careers/
+  source_type: eightfold
+  source_config:
+    host: app.eightfold.ai
+    domain: eightfold.ai
+    location: India
+  notes: added Dec 2026; 13 open jobs when checked
+  in_sheet: true
+expedia-group:
+  name: Expedia Group
+  careers_url: https://careers.expediagroup.com/
+  source_type: workday
+  source_config:
+    host: expedia.wd108.myworkdayjobs.com
+    tenant: expedia
+    site: search
+  notes: added Dec 2026; 67 open jobs when checked
+  in_sheet: true
+fivetran:
+  name: Fivetran
+  careers_url: https://job-boards.greenhouse.io/fivetran
+  source_type: greenhouse
+  source_config:
+    board: fivetran
+  notes: added Dec 2026; 176 open jobs when checked
+  in_sheet: true
+glance:
+  name: Glance
+  careers_url: https://job-boards.greenhouse.io/glance
+  source_type: greenhouse
+  source_config:
+    board: glance
+  notes: added Dec 2026; 25 open jobs when checked
+  in_sheet: true
+graviton:
+  name: Graviton
+  careers_url: https://job-boards.greenhouse.io/gravitonresearchcapital
+  source_type: greenhouse
+  source_config:
+    board: gravitonresearchcapital
+  notes: added Dec 2026; 22 open jobs when checked
+  in_sheet: true
+harness:
+  name: Harness
+  careers_url: https://job-boards.greenhouse.io/harnessinc
+  source_type: greenhouse
+  source_config:
+    board: harnessinc
+  notes: added Dec 2026; 60 open jobs when checked
+  in_sheet: true
+imc-trading:
+  name: IMC Trading
+  careers_url: https://job-boards.greenhouse.io/imc
+  source_type: greenhouse
+  source_config:
+    board: imc
+  notes: added Dec 2026; 138 open jobs when checked
+  in_sheet: true
+inmobi:
+  name: InMobi
+  careers_url: https://job-boards.greenhouse.io/inmobi
+  source_type: greenhouse
+  source_config:
+    board: inmobi
+  notes: added Dec 2026; 68 open jobs when checked
+  in_sheet: true
+intel:
+  name: Intel
+  careers_url: https://jobs.intel.com/
+  source_type: workday
+  source_config:
+    host: intel.wd1.myworkdayjobs.com
+    tenant: intel
+    site: External
+  notes: added Dec 2026; 133 open jobs when checked
+  in_sheet: true
+level-ai:
+  name: Level AI
+  careers_url: https://jobs.ashbyhq.com/level-ai
+  source_type: ashby
+  source_config:
+    board: level-ai
+  notes: added Dec 2026; 12 open jobs when checked
+  in_sheet: true
+micron:
+  name: Micron
+  careers_url: https://careers.micron.com/
+  source_type: eightfold
+  source_config:
+    host: careers.micron.com
+    domain: micron.com
+    location: India
+  notes: added Dec 2026; 234 open jobs when checked
+  in_sheet: true
+mongodb:
+  name: MongoDB
+  careers_url: https://job-boards.greenhouse.io/mongodb
+  source_type: greenhouse
+  source_config:
+    board: mongodb
+  notes: added Dec 2026; 448 open jobs when checked
+  in_sheet: true
+morgan-stanley:
+  name: Morgan Stanley
+  careers_url: https://www.morganstanley.com/careers
+  source_type: eightfold
+  source_config:
+    host: morganstanley.eightfold.ai
+    domain: morganstanley.com
+    location: India
+  notes: added Dec 2026; 43 open jobs when checked
+  in_sheet: true
+motive:
+  name: Motive
+  careers_url: https://job-boards.greenhouse.io/gomotive
+  source_type: greenhouse
+  source_config:
+    board: gomotive
+  notes: added Dec 2026; 180 open jobs when checked
+  in_sheet: true
+netradyne:
+  name: Netradyne
+  careers_url: https://job-boards.greenhouse.io/netradyne
+  source_type: greenhouse
+  source_config:
+    board: netradyne
+  notes: added Dec 2026; 31 open jobs when checked
+  in_sheet: true
+nutanix:
+  name: Nutanix
+  careers_url: https://careers.nutanix.com/
+  source_type: sitemap
+  source_config:
+    url: https://careers.nutanix.com/sitemap.xml
+    link_regex: /en/jobs/(\d+)/
+  notes: added Dec 2026; 247 open jobs when checked
+  in_sheet: true
+observe-ai:
+  name: Observe.AI
+  careers_url: https://job-boards.greenhouse.io/observeai
+  source_type: greenhouse
+  source_config:
+    board: observeai
+  notes: added Dec 2026; 8 open jobs when checked
+  in_sheet: true
+okta:
+  name: Okta
+  careers_url: https://job-boards.greenhouse.io/okta
+  source_type: greenhouse
+  source_config:
+    board: okta
+  notes: added Dec 2026; 340 open jobs when checked
+  in_sheet: true
+roblox:
+  name: Roblox
+  careers_url: https://job-boards.greenhouse.io/roblox
+  source_type: greenhouse
+  source_config:
+    board: roblox
+  notes: added Dec 2026; 259 open jobs when checked
+  in_sheet: true
+rubrik:
+  name: Rubrik
+  careers_url: https://job-boards.greenhouse.io/rubrik
+  source_type: greenhouse
+  source_config:
+    board: rubrik
+  notes: added Dec 2026; 229 open jobs when checked
+  in_sheet: true
+s-and-p-global:
+  name: S&P Global
+  careers_url: https://careers.spglobal.com/
+  source_type: workday
+  source_config:
+    host: spgi.wd5.myworkdayjobs.com
+    tenant: spgi
+    site: SPGI_Careers
+    applied_facets:
+      Location_Country:
+      - c4f78be1a8f14da0ab49ce1162348a5e
+  notes: added Dec 2026; 33 open jobs when checked
+  in_sheet: true
+samsara:
+  name: Samsara
+  careers_url: https://job-boards.greenhouse.io/samsara
+  source_type: greenhouse
+  source_config:
+    board: samsara
+  notes: added Dec 2026; 317 open jobs when checked
+  in_sheet: true
+sentinelone:
+  name: SentinelOne
+  careers_url: https://job-boards.greenhouse.io/sentinellabs
+  source_type: greenhouse
+  source_config:
+    board: sentinellabs
+  notes: added Dec 2026; 188 open jobs when checked
+  in_sheet: true
+smallest-ai:
+  name: Smallest.ai
+  careers_url: https://jobs.ashbyhq.com/smallest
+  source_type: ashby
+  source_config:
+    board: smallest
+  notes: added Dec 2026; 2 open jobs when checked
+  in_sheet: true
+sprinklr:
+  name: Sprinklr
+  careers_url: https://www.sprinklr.com/careers/
+  source_type: workday
+  source_config:
+    host: sprinklr.wd1.myworkdayjobs.com
+    tenant: sprinklr
+    site: careers
+    applied_facets:
+      locationCountry:
+      - c4f78be1a8f14da0ab49ce1162348a5e
+  notes: added Dec 2026; 9 open jobs when checked
+  in_sheet: true
+thomson-reuters:
+  name: Thomson Reuters
+  careers_url: https://careers.thomsonreuters.com/
+  source_type: workday
+  source_config:
+    host: thomsonreuters.wd5.myworkdayjobs.com
+    tenant: thomsonreuters
+    site: External_Career_Site
+    applied_facets:
+      Location_Country:
+      - c4f78be1a8f14da0ab49ce1162348a5e
+  notes: added Dec 2026; 26 open jobs when checked
+  in_sheet: true
+tower-research-capital:
+  name: Tower Research Capital
+  careers_url: https://job-boards.greenhouse.io/towerresearchcapital
+  source_type: greenhouse
+  source_config:
+    board: towerresearchcapital
+  notes: added Dec 2026; 90 open jobs when checked
+  in_sheet: true
+turing:
+  name: Turing
+  careers_url: https://job-boards.greenhouse.io/turing
+  source_type: greenhouse
+  source_config:
+    board: turing
+  notes: added Dec 2026; 30 open jobs when checked
+  in_sheet: true
+twilio:
+  name: Twilio
+  careers_url: https://job-boards.greenhouse.io/twilio
+  source_type: greenhouse
+  source_config:
+    board: twilio
+  notes: added Dec 2026; 111 open jobs when checked
+  in_sheet: true
+workday:
+  name: Workday
+  careers_url: https://www.workday.com/en-us/company/careers/overview.html
+  source_type: workday
+  source_config:
+    host: workday.wd5.myworkdayjobs.com
+    tenant: workday
+    site: Workday
+    applied_facets:
+      Location_Country:
+      - c4f78be1a8f14da0ab49ce1162348a5e
+  notes: added Dec 2026; 5 open jobs when checked
+  in_sheet: true
+avalara:
+  name: Avalara
+  careers_url: https://careers.avalara.com/
+  source_type: jibe
+  source_config:
+    base: https://careers.avalara.com
+    path: careers-home
+  notes: added Dec 2026; 42 open jobs when checked
+  in_sheet: true
+c3-ai:
+  name: C3 AI
+  careers_url: https://job-boards.greenhouse.io/c3iot
+  source_type: greenhouse
+  source_config:
+    board: c3iot
+  notes: added Dec 2026; 89 open jobs when checked
+  in_sheet: true
+commvault:
+  name: Commvault
+  careers_url: https://job-boards.greenhouse.io/commvault
+  source_type: greenhouse
+  source_config:
+    board: commvault
+  notes: added Dec 2026; 62 open jobs when checked
+  in_sheet: true
+couchbase:
+  name: Couchbase
+  careers_url: https://job-boards.greenhouse.io/couchbaseinc
+  source_type: greenhouse
+  source_config:
+    board: couchbaseinc
+  notes: added Dec 2026; 17 open jobs when checked
+  in_sheet: true
+druva:
+  name: Druva
+  careers_url: https://job-boards.greenhouse.io/druva
+  source_type: greenhouse
+  source_config:
+    board: druva
+  notes: added Dec 2026; 18 open jobs when checked
+  in_sheet: true
+flix-flixbus:
+  name: Flix (FlixBus)
+  careers_url: https://job-boards.greenhouse.io/flix
+  source_type: greenhouse
+  source_config:
+    board: flix
+  notes: added Dec 2026; 184 open jobs when checked
+  in_sheet: true
+godaddy:
+  name: GoDaddy
+  careers_url: https://job-boards.greenhouse.io/godaddy
+  source_type: greenhouse
+  source_config:
+    board: godaddy
+  notes: added Dec 2026; 20 open jobs when checked
+  in_sheet: true
+highlevel:
+  name: HighLevel
+  careers_url: https://jobs.lever.co/gohighlevel
+  source_type: lever
+  source_config:
+    company: gohighlevel
+    eu: false
+  notes: added Dec 2026; 84 open jobs when checked
+  in_sheet: true
+highradius:
+  name: HighRadius
+  careers_url: https://job-boards.greenhouse.io/highradius
+  source_type: greenhouse
+  source_config:
+    board: highradius
+  notes: added Dec 2026; 63 open jobs when checked
+  in_sheet: true
+icertis:
+  name: Icertis
+  careers_url: https://www.icertis.com/company/careers/
+  source_type: oracle_hcm
+  source_config:
+    host: iaaviz.fa.ocs.oraclecloud.com
+    site: Jobs-at-Icertis
+  notes: added Dec 2026; 28 open jobs when checked
+  in_sheet: true
+jfrog:
+  name: JFrog
+  careers_url: https://job-boards.greenhouse.io/jfrog
+  source_type: greenhouse
+  source_config:
+    board: jfrog
+  notes: added Dec 2026; 86 open jobs when checked
+  in_sheet: true
+logicmonitor:
+  name: LogicMonitor
+  careers_url: https://job-boards.greenhouse.io/logicmonitor
+  source_type: greenhouse
+  source_config:
+    board: logicmonitor
+  notes: added Dec 2026; 36 open jobs when checked
+  in_sheet: true
+mindtickle:
+  name: Mindtickle
+  careers_url: https://jobs.lever.co/mindtickle
+  source_type: lever
+  source_config:
+    company: mindtickle
+    eu: false
+  notes: added Dec 2026; 17 open jobs when checked
+  in_sheet: true
+netskope:
+  name: Netskope
+  careers_url: https://job-boards.greenhouse.io/netskope
+  source_type: greenhouse
+  source_config:
+    board: netskope
+  notes: added Dec 2026; 137 open jobs when checked
+  in_sheet: true
+new-relic:
+  name: New Relic
+  careers_url: https://job-boards.greenhouse.io/newrelic
+  source_type: greenhouse
+  source_config:
+    board: newrelic
+  notes: added Dec 2026; 42 open jobs when checked
+  in_sheet: true
+nium:
+  name: Nium
+  careers_url: https://jobs.lever.co/nium
+  source_type: lever
+  source_config:
+    company: nium
+    eu: false
+  notes: added Dec 2026; 37 open jobs when checked
+  in_sheet: true
+paytm:
+  name: Paytm
+  careers_url: https://jobs.lever.co/paytm
+  source_type: lever
+  source_config:
+    company: paytm
+    eu: false
+  notes: added Dec 2026; 191 open jobs when checked
+  in_sheet: true
+philips:
+  name: Philips
+  careers_url: https://www.careers.philips.com/
+  source_type: sitemap
+  source_config:
+    url: https://www.careers.philips.com/sitemap.xml
+    link_regex: /global/en/job/(\d+)/
+  notes: added Dec 2026; 762 open jobs when checked
+  in_sheet: true
+pocket-fm:
+  name: Pocket FM
+  careers_url: https://jobs.lever.co/pocketfm
+  source_type: lever
+  source_config:
+    company: pocketfm
+    eu: false
+  notes: added Dec 2026; 14 open jobs when checked
+  in_sheet: true
+pubmatic:
+  name: PubMatic
+  careers_url: https://job-boards.greenhouse.io/pubmatic
+  source_type: greenhouse
+  source_config:
+    board: pubmatic
+  notes: added Dec 2026; 80 open jobs when checked
+  in_sheet: true
+quantiphi:
+  name: Quantiphi
+  careers_url: https://quantiphi.com/careers/
+  source_type: workday
+  source_config:
+    host: quantiphi.wd1.myworkdayjobs.com
+    tenant: quantiphi
+    site: Careers_at_Quantiphi
+  notes: added Dec 2026; 52 open jobs when checked
+  in_sheet: true
+sigmoid:
+  name: Sigmoid
+  careers_url: https://job-boards.greenhouse.io/sigmoid
+  source_type: greenhouse
+  source_config:
+    board: sigmoid
+  notes: added Dec 2026; 47 open jobs when checked
+  in_sheet: true
+signoz:
+  name: SigNoz
+  careers_url: https://jobs.ashbyhq.com/signoz
+  source_type: ashby
+  source_config:
+    board: signoz
+  notes: added Dec 2026; 15 open jobs when checked
+  in_sheet: true
+singlestore:
+  name: SingleStore
+  careers_url: https://job-boards.greenhouse.io/singlestore
+  source_type: greenhouse
+  source_config:
+    board: singlestore
+  notes: added Dec 2026; 38 open jobs when checked
+  in_sheet: true
+smartsheet:
+  name: Smartsheet
+  careers_url: https://job-boards.greenhouse.io/smartsheet
+  source_type: greenhouse
+  source_config:
+    board: smartsheet
+  notes: added Dec 2026; 75 open jobs when checked
+  in_sheet: true
+sumo-logic:
+  name: Sumo Logic
+  careers_url: https://job-boards.greenhouse.io/sumologic
+  source_type: greenhouse
+  source_config:
+    board: sumologic
+  notes: added Dec 2026; 25 open jobs when checked
+  in_sheet: true
+yugabytedb:
+  name: YugabyteDB
+  careers_url: https://job-boards.greenhouse.io/yugabyte
+  source_type: greenhouse
+  source_config:
+    board: yugabyte
+  notes: added Dec 2026; 18 open jobs when checked
+  in_sheet: true
+zeta:
+  name: Zeta
+  careers_url: https://jobs.lever.co/zeta
+  source_type: lever
+  source_config:
+    company: zeta
+    eu: false
+  notes: added Dec 2026; 33 open jobs when checked
+  in_sheet: true
+zeta-global:
+  name: Zeta Global
+  careers_url: https://job-boards.greenhouse.io/zetaglobal
+  source_type: greenhouse
+  source_config:
+    board: zetaglobal
+  notes: added Dec 2026; 98 open jobs when checked
+  in_sheet: true
+tamara:
+  name: Tamara
+  careers_url: https://job-boards.greenhouse.io/tamara
+  source_type: greenhouse
+  source_config:
+    board: tamara
+  notes: added Dec 2026; 38 open jobs when checked
+  in_sheet: true
+arize-ai:
+  name: Arize AI
+  careers_url: https://job-boards.greenhouse.io/arizeai
+  source_type: greenhouse
+  source_config:
+    board: arizeai
+  notes: added Dec 2026; 15 open jobs when checked
+  in_sheet: true
+binance:
+  name: Binance
+  careers_url: https://job-boards.greenhouse.io/binance
+  source_type: greenhouse
+  source_config:
+    board: binance
+  notes: added Dec 2026; 230 open jobs when checked
+  in_sheet: true
+okx:
+  name: OKX
+  careers_url: https://job-boards.greenhouse.io/okx
+  source_type: greenhouse
+  source_config:
+    board: okx
+  notes: added Dec 2026; 402 open jobs when checked
+  in_sheet: true
+thunes:
+  name: Thunes
+  careers_url: https://job-boards.greenhouse.io/thunes
+  source_type: greenhouse
+  source_config:
+    board: thunes
+  notes: added Dec 2026; 41 open jobs when checked
+  in_sheet: true
+clickhouse:
+  name: ClickHouse
+  careers_url: https://jobs.ashbyhq.com/clickhouse
+  source_type: ashby
+  source_config:
+    board: clickhouse
+  notes: added Dec 2026; 214 open jobs when checked
+  in_sheet: true
+nebius:
+  name: Nebius
+  careers_url: https://job-boards.greenhouse.io/nebius
+  source_type: greenhouse
+  source_config:
+    board: nebius
+  notes: added Dec 2026; 330 open jobs when checked
+  in_sheet: true
+optiver:
+  name: Optiver
+  careers_url: https://job-boards.greenhouse.io/optiverus
+  source_type: greenhouse
+  source_config:
+    board: optiverus
+  notes: added Dec 2026; 138 open jobs when checked
+  in_sheet: true
+mollie:
+  name: Mollie
+  careers_url: https://jobs.ashbyhq.com/mollie
+  source_type: ashby
+  source_config:
+    board: mollie
+  notes: added Dec 2026; 49 open jobs when checked
+  in_sheet: true
+aleph-alpha:
+  name: Aleph Alpha
+  careers_url: https://jobs.ashbyhq.com/alephalpha
+  source_type: ashby
+  source_config:
+    board: alephalpha
+  notes: added Dec 2026; 6 open jobs when checked
+  in_sheet: true
+n26:
+  name: N26
+  careers_url: https://job-boards.greenhouse.io/n26
+  source_type: greenhouse
+  source_config:
+    board: n26
+  notes: added Dec 2026; 27 open jobs when checked
+  in_sheet: true
+sumup:
+  name: SumUp
+  careers_url: https://job-boards.greenhouse.io/sumup
+  source_type: greenhouse
+  source_config:
+    board: sumup
+  notes: added Dec 2026; 341 open jobs when checked
+  in_sheet: true
+trivago:
+  name: trivago
+  careers_url: https://job-boards.greenhouse.io/trivago
+  source_type: greenhouse
+  source_config:
+    board: trivago
+  notes: added Dec 2026; 18 open jobs when checked
+  in_sheet: true
+anthropic:
+  name: Anthropic
+  careers_url: https://job-boards.greenhouse.io/anthropic
+  source_type: greenhouse
+  source_config:
+    board: anthropic
+  notes: added Dec 2026; 719 open jobs when checked
+  in_sheet: true
+decagon:
+  name: Decagon
+  careers_url: https://jobs.ashbyhq.com/decagon
+  source_type: ashby
+  source_config:
+    board: decagon
+  notes: added Dec 2026; 88 open jobs when checked
+  in_sheet: true
+elevenlabs:
+  name: ElevenLabs
+  careers_url: https://jobs.ashbyhq.com/elevenlabs
+  source_type: ashby
+  source_config:
+    board: elevenlabs
+  notes: added Dec 2026; 83 open jobs when checked
+  in_sheet: true
+lovable:
+  name: Lovable
+  careers_url: https://jobs.ashbyhq.com/lovable
+  source_type: ashby
+  source_config:
+    board: lovable
+  notes: added Dec 2026; 79 open jobs when checked
+  in_sheet: true
+mistral-ai:
+  name: Mistral AI
+  careers_url: https://jobs.ashbyhq.com/mistral.ai
+  source_type: ashby
+  source_config:
+    board: mistral.ai
+  notes: added Dec 2026; 291 open jobs when checked
+  in_sheet: true
+openai:
+  name: OpenAI
+  careers_url: https://jobs.ashbyhq.com/openai
+  source_type: ashby
+  source_config:
+    board: openai
+  notes: added Dec 2026; 903 open jobs when checked
+  in_sheet: true
+perplexity:
+  name: Perplexity
+  careers_url: https://jobs.ashbyhq.com/perplexity
+  source_type: ashby
+  source_config:
+    board: perplexity
+  notes: added Dec 2026; 147 open jobs when checked
+  in_sheet: true
+scale-ai:
+  name: Scale AI
+  careers_url: https://job-boards.greenhouse.io/scaleai
+  source_type: greenhouse
+  source_config:
+    board: scaleai
+  notes: added Dec 2026; 162 open jobs when checked
+  in_sheet: true
+sierra:
+  name: Sierra
+  careers_url: https://jobs.ashbyhq.com/sierra
+  source_type: ashby
+  source_config:
+    board: sierra
+  notes: added Dec 2026; 200 open jobs when checked
+  in_sheet: true
+assemblyai:
+  name: AssemblyAI
+  careers_url: https://job-boards.greenhouse.io/assemblyai
+  source_type: greenhouse
+  source_config:
+    board: assemblyai
+  notes: added Dec 2026; 17 open jobs when checked
+  in_sheet: true
+checkout-com:
+  name: Checkout.com
+  careers_url: https://jobs.ashbyhq.com/checkout.com
+  source_type: ashby
+  source_config:
+    board: checkout.com
+  notes: added Dec 2026; 160 open jobs when checked
+  in_sheet: true
+dataiku:
+  name: Dataiku
+  careers_url: https://job-boards.greenhouse.io/dataiku
+  source_type: greenhouse
+  source_config:
+    board: dataiku
+  notes: added Dec 2026; 31 open jobs when checked
+  in_sheet: true
+faculty:
+  name: Faculty
+  careers_url: https://jobs.ashbyhq.com/faculty
+  source_type: ashby
+  source_config:
+    board: faculty
+  notes: added Dec 2026; 95 open jobs when checked
+  in_sheet: true
+isomorphic-labs:
+  name: Isomorphic Labs
+  careers_url: https://job-boards.greenhouse.io/isomorphiclabs
+  source_type: greenhouse
+  source_config:
+    board: isomorphiclabs
+  notes: added Dec 2026; 41 open jobs when checked
+  in_sheet: true
+luma-ai:
+  name: Luma AI
+  careers_url: https://jobs.ashbyhq.com/lumaai
+  source_type: ashby
+  source_config:
+    board: lumaai
+  notes: added Dec 2026; 11 open jobs when checked
+  in_sheet: true
+modal:
+  name: Modal
+  careers_url: https://jobs.ashbyhq.com/modal
+  source_type: ashby
+  source_config:
+    board: modal
+  notes: added Dec 2026; 63 open jobs when checked
+  in_sheet: true
+polyai:
+  name: PolyAI
+  careers_url: https://job-boards.greenhouse.io/polyai
+  source_type: greenhouse
+  source_config:
+    board: polyai
+  notes: added Dec 2026; 11 open jobs when checked
+  in_sheet: true
+wayve:
+  name: Wayve
+  careers_url: https://jobs.ashbyhq.com/wayve
+  source_type: ashby
+  source_config:
+    board: wayve
+  notes: added Dec 2026; 143 open jobs when checked
+  in_sheet: true
+writer:
+  name: Writer
+  careers_url: https://jobs.ashbyhq.com/writer
+  source_type: ashby
+  source_config:
+    board: writer
+  notes: added Dec 2026; 49 open jobs when checked
+  in_sheet: true
+contentful:
+  name: Contentful
+  careers_url: https://job-boards.greenhouse.io/contentful
+  source_type: greenhouse
+  source_config:
+    board: contentful
+  notes: added Dec 2026; 47 open jobs when checked
+  in_sheet: true
+crypto-com:
+  name: Crypto.com
+  careers_url: https://jobs.lever.co/crypto
+  source_type: lever
+  source_config:
+    company: crypto
+    eu: false
+  notes: added Dec 2026; 99 open jobs when checked
+  in_sheet: true
+deliveroo:
+  name: Deliveroo
+  careers_url: https://job-boards.greenhouse.io/deliveroo
+  source_type: greenhouse
+  source_config:
+    board: deliveroo
+  notes: added Dec 2026; 186 open jobs when checked
+  in_sheet: true
+klaviyo:
+  name: Klaviyo
+  careers_url: https://job-boards.greenhouse.io/klaviyo
+  source_type: greenhouse
+  source_config:
+    board: klaviyo
+  notes: added Dec 2026; 126 open jobs when checked
+  in_sheet: true
+quantexa:
+  name: Quantexa
+  careers_url: https://jobs.ashbyhq.com/quantexa
+  source_type: ashby
+  source_config:
+    board: quantexa
+  notes: added Dec 2026; 58 open jobs when checked
+  in_sheet: true
+figma:
+  name: Figma
+  careers_url: https://job-boards.greenhouse.io/figma
+  source_type: greenhouse
+  source_config:
+    board: figma
+  notes: added Dec 2026; 147 open jobs when checked
+  in_sheet: true
+ramp:
+  name: Ramp
+  careers_url: https://jobs.ashbyhq.com/ramp
+  source_type: ashby
+  source_config:
+    board: ramp
+  notes: added Dec 2026; 185 open jobs when checked
+  in_sheet: true
+affirm:
+  name: Affirm
+  careers_url: https://job-boards.greenhouse.io/affirm
+  source_type: greenhouse
+  source_config:
+    board: affirm
+  notes: added Dec 2026; 222 open jobs when checked
+  in_sheet: true
+asana:
+  name: Asana
+  careers_url: https://job-boards.greenhouse.io/asana
+  source_type: greenhouse
+  source_config:
+    board: asana
+  notes: added Dec 2026; 118 open jobs when checked
+  in_sheet: true
+baseten:
+  name: Baseten
+  careers_url: https://jobs.ashbyhq.com/baseten
+  source_type: ashby
+  source_config:
+    board: baseten
+  notes: added Dec 2026; 112 open jobs when checked
+  in_sheet: true
+brex:
+  name: Brex
+  careers_url: https://job-boards.greenhouse.io/brex
+  source_type: greenhouse
+  source_config:
+    board: brex
+  notes: added Dec 2026; 288 open jobs when checked
+  in_sheet: true
+dropbox:
+  name: Dropbox
+  careers_url: https://job-boards.greenhouse.io/dropbox
+  source_type: greenhouse
+  source_config:
+    board: dropbox
+  notes: added Dec 2026; 89 open jobs when checked
+  in_sheet: true
+instacart:
+  name: Instacart
+  careers_url: https://job-boards.greenhouse.io/instacart
+  source_type: greenhouse
+  source_config:
+    board: instacart
+  notes: added Dec 2026; 109 open jobs when checked
+  in_sheet: true
+pinterest:
+  name: Pinterest
+  careers_url: https://job-boards.greenhouse.io/pinterest
+  source_type: greenhouse
+  source_config:
+    board: pinterest
+  notes: added Dec 2026; 130 open jobs when checked
+  in_sheet: true
+reddit:
+  name: Reddit
+  careers_url: https://job-boards.greenhouse.io/reddit
+  source_type: greenhouse
+  source_config:
+    board: reddit
+  notes: added Dec 2026; 183 open jobs when checked
+  in_sheet: true
+robinhood:
+  name: Robinhood
+  careers_url: https://job-boards.greenhouse.io/robinhood
+  source_type: greenhouse
+  source_config:
+    board: robinhood
+  notes: added Dec 2026; 181 open jobs when checked
+  in_sheet: true
+waabi:
+  name: Waabi
+  careers_url: https://jobs.lever.co/waabi
+  source_type: lever
+  source_config:
+    company: waabi
+    eu: false
+  notes: added Dec 2026; 69 open jobs when checked
+  in_sheet: true
+cockroach-labs:
+  name: Cockroach Labs
+  careers_url: https://job-boards.greenhouse.io/cockroachlabs
+  source_type: greenhouse
+  source_config:
+    board: cockroachlabs
+  notes: added Dec 2026; 7 open jobs when checked
+  in_sheet: true
+faire:
+  name: Faire
+  careers_url: https://job-boards.greenhouse.io/faire
+  source_type: greenhouse
+  source_config:
+    board: faire
+  notes: added Dec 2026; 71 open jobs when checked
+  in_sheet: true
+hopper:
+  name: Hopper
+  careers_url: https://jobs.ashbyhq.com/hopper
+  source_type: ashby
+  source_config:
+    board: hopper
+  notes: added Dec 2026; 44 open jobs when checked
+  in_sheet: true
+jobber:
+  name: Jobber
+  careers_url: https://jobs.ashbyhq.com/jobber
+  source_type: ashby
+  source_config:
+    board: jobber
+  notes: added Dec 2026; 41 open jobs when checked
+  in_sheet: true
+mozilla:
+  name: Mozilla
+  careers_url: https://job-boards.greenhouse.io/mozilla
+  source_type: greenhouse
+  source_config:
+    board: mozilla
+  notes: added Dec 2026; 135 open jobs when checked
+  in_sheet: true
+redis:
+  name: Redis
+  careers_url: https://jobs.ashbyhq.com/redis
+  source_type: ashby
+  source_config:
+    board: redis
+  notes: added Dec 2026; 28 open jobs when checked
+  in_sheet: true
+block:
+  name: Block
+  careers_url: https://job-boards.greenhouse.io/block
+  source_type: greenhouse
+  source_config:
+    board: block
+  notes: added Dec 2026; 186 open jobs when checked
+  in_sheet: true
+woven-by-toyota:
+  name: Woven by Toyota
+  careers_url: https://jobs.lever.co/woven-by-toyota
+  source_type: lever
+  source_config:
+    company: woven-by-toyota
+    eu: false
+  notes: added Dec 2026; 150 open jobs when checked
+  in_sheet: true
+smartnews:
+  name: SmartNews
+  careers_url: https://careers.smartnews.com/en/
+  source_type: workable
+  source_config:
+    account: smartnews
+  notes: added Dec 2026; 29 open jobs when checked
+  in_sheet: true
+supabase:
+  name: Supabase
+  careers_url: https://jobs.ashbyhq.com/supabase
+  source_type: ashby
+  source_config:
+    board: supabase
+  notes: added Dec 2026; 80 open jobs when checked
+  in_sheet: true
+zapier:
+  name: Zapier
+  careers_url: https://jobs.ashbyhq.com/zapier
+  source_type: ashby
+  source_config:
+    board: zapier
+  notes: added Dec 2026; 6 open jobs when checked
+  in_sheet: true
+deepgram:
+  name: Deepgram
+  careers_url: https://jobs.ashbyhq.com/deepgram
+  source_type: ashby
+  source_config:
+    board: deepgram
+  notes: added Dec 2026; 41 open jobs when checked
+  in_sheet: true
+temporal:
+  name: Temporal
+  careers_url: https://jobs.ashbyhq.com/temporal
+  source_type: ashby
+  source_config:
+    board: temporal
+  notes: added Dec 2026; 102 open jobs when checked
+  in_sheet: true
+vercel:
+  name: Vercel
+  careers_url: https://job-boards.greenhouse.io/vercel
+  source_type: greenhouse
+  source_config:
+    board: vercel
+  notes: added Dec 2026; 77 open jobs when checked
+  in_sheet: true
