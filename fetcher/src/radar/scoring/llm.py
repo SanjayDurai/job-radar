@@ -27,7 +27,8 @@ SYSTEM_PROMPT = """You assess how well a job posting fits one specific candidate
 Candidate:
 - {experience} years of experience (first job), current role: {current_role}
 - Skills: {skills}
-- Wants: AI/ML engineering, GenAI/LLM, agentic AI, applied science, data science, Python/automation roles
+- Wants: Forward Deployed Engineer (FDE) and AI engineering roles, GenAI/LLM, agentic AI, applied AI,
+  data science, Python/automation roles
 - Fits roles asking 0-3 years (a "2-4 years" or "3+" ask is a stretch but possible). Senior/Staff/Lead/Manager roles do not fit.
 - Based in Chennai, India. Open to other Indian cities and to moving abroad with visa sponsorship.
 

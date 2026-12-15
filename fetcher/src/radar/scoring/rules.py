@@ -7,7 +7,7 @@ from dataclasses import dataclass, field
 from decimal import Decimal
 from typing import Any
 
-from radar.filters import AI_TITLE, check_location, check_title
+from radar.filters import AI_TITLE, FDE_TITLE, check_location, check_title
 from radar.profile import experience_years
 
 # --- years of experience ----------------------------------------------------------------------------
@@ -177,8 +177,9 @@ def score_rules(
             break
 
     # Title
-    ai_title = bool(AI_TITLE.search(job.title))
-    if ai_title:
+    if FDE_TITLE.search(job.title):
+        add("Forward Deployed Engineer role", pts["title_ai"])
+    elif AI_TITLE.search(job.title):
         add("AI/ML role in the title", pts["title_ai"])
     else:
         add("software engineering title", pts["title_generic"])

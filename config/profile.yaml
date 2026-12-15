@@ -12,8 +12,10 @@ skills:
   - AWS Lambda
   - Automation
 
-# Title must contain at least one of these (case-insensitive, word-ish match)
+# Reference list of target titles. The real matching lives in fetcher/src/radar/filters.py (AI_TITLE,
+# FDE_TITLE, GENERIC_SWE_TITLE): change both together.
 target_title_keywords:
+  - forward deployed engineer   # main target from Dec 2026, scored like an AI title
   - ai engineer
   - ml engineer
   - machine learning
@@ -32,6 +34,8 @@ target_title_keywords:
   - software engineer        # accepted, but scored lower unless AI/ML appears in title or description
   - software development engineer
   - sde
+  - solutions engineer        # FDE-adjacent, scored like a generic title
+  - deployment engineer
 
 # Any of these in the title => excluded
 exclude_title_keywords:

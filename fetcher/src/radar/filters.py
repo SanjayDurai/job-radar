@@ -20,10 +20,13 @@ AI_TITLE = re.compile(
     r"|ai automation|rag\b",
     re.I,
 )
+# Forward Deployed Engineer (FDE) roles: a main target, scored like an AI title even without "AI" in it
+FDE_TITLE = re.compile(r"forward[- ]deployed|\bfdes?\b", re.I)
 GENERIC_SWE_TITLE = re.compile(
     r"software (development |dev )?engineer|software developer|\bsde\b|\bswe\b|member of technical staff|\bmts\b"
     r"|backend engineer|back-end engineer|automation engineer|engineer i\b|engineer ii\b|engineer 1\b|engineer 2\b"
-    r"|associate engineer|graduate engineer|product engineer|platform engineer",
+    r"|associate engineer|graduate engineer|product engineer|platform engineer"
+    r"|solutions? engineer|deployment engineer",  # FDE-adjacent; scored lower unless the description is AI work
     re.I,
 )
 TOO_SENIOR_LEVEL = re.compile(
@@ -63,6 +66,8 @@ def check_title(title: str) -> TitleVerdict:
     m = TOO_SENIOR_LEVEL.search(t)
     if m:
         return TitleVerdict(False, f"too-senior level '{m.group(0)}' in title")
+    if FDE_TITLE.search(title):
+        return TitleVerdict(True, "Forward Deployed Engineer title", ai_title=True)
     if AI_TITLE.search(HUMAN_AGENT.sub(" ", title)):
         return TitleVerdict(True, "AI/ML title", ai_title=True)
     if GENERIC_SWE_TITLE.search(title):

@@ -60,6 +60,23 @@ def test_human_support_agents_are_not_ai_jobs():
     assert check_title("Software Engineer, Agent").ai_title
 
 
+def test_forward_deployed_engineer_titles_are_targets():
+    for title in (
+        "Forward Deployed Engineer",
+        "Forward-Deployed Software Engineer",
+        "Forward Deployed Engineer II",
+        "FDE - Bengaluru",
+        "Forward Deployed Engineer, Applied AI",
+    ):
+        v = check_title(title)
+        assert v.ok and v.ai_title, title
+    assert not check_title("Senior Forward Deployed Engineer").ok  # seniority rules still apply
+    assert not check_title("Forward Deployed Engineering Manager").ok
+    v = check_title("Solutions Engineer")
+    assert v.ok and not v.ai_title  # FDE-adjacent: accepted, scored like a generic title
+    assert check_title("AI Deployment Engineer").ai_title
+
+
 def test_word_boundaries():
     assert check_title("Leadership-free ML Engineer").ok  # 'lead' only as a whole word
     assert check_title("Internal Tools ML Engineer").ok  # 'intern' only as a whole word
